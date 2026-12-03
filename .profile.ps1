@@ -10,7 +10,7 @@
 # and make powershell recognize ~\ as $HOME
 # in paths
 #
-set-variable -name HOME -value (resolve-path $env:Home).Path -force
+set-variable -name HOME -value (resolve-path $env:HOME).Path -force
 (get-psprovider FileSystem).Home = $HOME
 
 #
@@ -48,4 +48,12 @@ Import-Module ~/scripts/ProfileUtils.psm1 -Scope Global
 if ($IsWindows) {
   . ~/scripts/Set-WindowsProfile.ps1
   $env:TERM = 'xterm-256color'
+
+  # Work claude
+  function claude-work {
+    $old = $env:CLAUDE_CONFIG_DIR
+    $folder = [System.Environment]::GetFolderPath([System.Environment+SpecialFolder]::UserProfile)
+    $env:CLAUDE_CONFIG_DIR = "$folder\.claude-work"
+    try { claude @args } finally { $env:CLAUDE_CONFIG_DIR = $old }
+  }
 }
