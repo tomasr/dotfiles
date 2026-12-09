@@ -5,9 +5,9 @@
   "lualine.nvim": { "branch": "master", "commit": "221ce6b2d999187044529f49da6554a92f740a96" },
   "neo-tree.nvim": { "branch": "main", "commit": "760d9701953ad2b0277fe9776ba99bb011ecac2b" },
   "nui.nvim": { "branch": "main", "commit": "10fc361835c856ba4233ef5ea135b919bf3dce97" },
-  "nvim-treesitter": { "branch": "main", "commit": "d3b72927d068ca6d30a7e2abf2eea660a14414a9" },
-  "nvim-web-devicons": { "branch": "master", "commit": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c" },
-  "onedark.nvim": { "branch": "master", "commit": "a7cf93e489a8aad55de3e26b8caaf99ac3c80d1f" },
+  "nvim-treesitter": { "branch": "main", "commit": "a7250f678e38943f12cd72c6d962ad564626c0aa" },
+  "nvim-web-devicons": { "branch": "master", "commit": "ff24e6b2dca4468aceb55418aa6938273dadb8eb" },
+  "onedark.nvim": { "branch": "master", "commit": "eefd080002ca7371562322ac0b5387afab39f0ef" },
   "plenary.nvim": { "branch": "master", "commit": "74b06c6c75e4eeb3108ec01852001636d85a932b" },
   "rainbow-delimiters.nvim": { "branch": "master", "commit": "65734f76783705255d9ede8a6e4692e1572801a5" },
   "sonokai": { "branch": "master", "commit": "b023c5280b16fe2366f5e779d8d2756b3e5ee9c3" }

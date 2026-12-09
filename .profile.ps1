@@ -35,6 +35,10 @@ function script:Append-Path([string] $path ) {
   }
 }
 
+function Rename-Terminal([String]$name) {
+  $Host.UI.RawUI.WindowTitle = $name
+}
+
 
 append-path "$TOOLS"
 
